@@ -4,8 +4,8 @@ description: TypeScript and JavaScript coding style conventions, centered on top
 license: CC0 1.0
 metadata:
   author: Paleo
-  version: "0.4.1"
-  repository: https://github.com/paleo/skills
+  version: "0.4.2"
+  repository: https://github.com/paleo/paleo-skills
 ---
 
 # Top-Down TypeScript Coding Style
