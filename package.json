@@ -20,11 +20,11 @@
   },
   "dependencies": {
     "@typeonly/validator": "^1.1.2",
-    "marked": "^18.0.14",
-    "playwright": "^1.63.0"
+    "marked": "^18.3.0",
+    "playwright": "^1.65.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.14",
+    "@biomejs/biome": "^2.6.9",
     "@types/node": "^26.6.11",
     "typeonly": "^1.1.3",
     "typescript": "^7.0.2"

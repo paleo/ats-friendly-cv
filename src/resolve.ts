@@ -348,7 +348,7 @@ export function findFirstWorkStart(cv: Cv): string {
     .filter((entry) => entry.kind === "position" || entry.kind === "freelance")
     .map((entry) => entry.start);
   if (starts.length === 0) throw new Error("{yearsOfExperience} requires a position entry");
-  return starts.reduce((first, start) => (start < first ? start : first));
+  return starts.sort()[0];
 }
 
 function resolveHighlights(context: ResolveContext): string[] {
