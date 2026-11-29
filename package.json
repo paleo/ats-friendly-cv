@@ -15,8 +15,9 @@
     "skill-years": "npm run typeonly && node src/skill-years.ts",
     "test": "npm run typeonly && node --test tests/*.test.ts",
     "typecheck": "tsc -p .",
-    "lint": "biome check",
-    "lint:fix": "biome check --write"
+    "lint": "biome check && npm run lint:md",
+    "lint:fix": "biome check --write && npm run lint:md -- --fix",
+    "lint:md": "npx -y markdownlint-cli2@0.24.2"
   },
   "dependencies": {
     "@typeonly/validator": "^1.1.2",

@@ -30,6 +30,7 @@ Rules:
 
 - Upgrade every dependency, major versions included. Set each [pinned package](#pinned-packages) back to the latest version of its allowed range before the install.
 - Search the code for dependency versions written outside `package.json`, such as the `$schema` address of `biome.json`, and update them. `npm-check-updates` does not see them.
+- Bump by hand the `markdownlint-cli2` version pinned in the `lint:md` script.
 - Leave the Node and npm versions unchanged: `.nvmrc` and `engines`.
 - Fix what breaks, in code, configuration or types. Read the migration guide of each new major version.
 - When a dependency causes too much trouble, revert it to its previous version and pin it below, with the reason.
@@ -40,8 +41,8 @@ Rules:
 
 - After a Biome upgrade, run `npx biome migrate --write`. It updates `biome.json` and its `$schema` address.
 - When a new Biome version checks more files, as 2.6 did with Markdown and YAML, keep the checks on. Exclude only the files that tools write, with negated globs in `files.includes`.
-- Turn on `"markdown": { "parser": { "frontmatter": true } }` in the Biome configuration. Without it, `npm run lint:fix` breaks the YAML front matter of the docs.
-- Run `npm run lint:fix` and review the result. Biome aligns the columns of Markdown tables and removes the spaces at both ends of an inline code span, as CommonMark does when it renders one.
+- Keep `"markdown": { "parser": { "frontmatter": true }, "formatter": { "enabled": false } }` in the Biome configuration. The parser reads the YAML front matter of the docs. The formatter stays off because it pads tables: `lint:md` compacts them instead, with `.markdownlint-cli2.mjs`.
+- Run `npm run lint:fix` and review the result.
 
 ## Pinned packages
 

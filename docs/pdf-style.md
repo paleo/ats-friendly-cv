@@ -26,18 +26,18 @@ LinkedIn and skill-years can omit `stylesheets`. The LinkedIn helper retains its
 
 `src/render-html.ts` is the markup reference. Style these hooks without changing the text order:
 
-| Area              | Hooks                                                                                                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Header            | `.cv-header`, `.name` (`h1`), `.headline`, `.personal-details` (`ul`), `.photo` (`img`)                                                                                                                                        |
-| Sections          | `.section` with `h2`; `.section-summary`, `.section-highlights`, `.section-skills`, `.section-experience`, `.section-projects`, `.section-education`, `.section-certifications`, `.section-languages`, `.section-publications` |
-| Experience groups | `.group`, optional `h3` subtitle                                                                                                                                                                                               |
-| Entries           | `.entry` (`article`), `.entry-compact` when no description, `h4` heading, `.entry-title`, `.context`                                                                                                                           |
-| Heading tags      | `.tag`, `.tag-period`, `.tag-organization`, `.tag-place`, `.tag-place-distant`, `.tag-work-mode`                                                                                                                               |
-| Bullets           | `.bullets` with `.highlights` or `.description`, `li`, `.bullet`                                                                                                                                                               |
-| Skills            | `.skills` (`ul`), `.skill-group` (`strong`), `.keyword`, `.keyword-highlighted`                                                                                                                                                |
-| Entry keywords    | `.keywords` (`p`), `.keywords-label`, `.keyword`, `.keyword-highlighted`                                                                                                                                                       |
-| Other lines       | `.lines` (`ul`) for education, certifications, languages and publications                                                                                                                                                      |
-| Separators        | `.field-separator` between entry fields and keywords                                                                                                                                                                           |
+| Area | Hooks |
+| --- | --- |
+| Header | `.cv-header`, `.name` (`h1`), `.headline`, `.personal-details` (`ul`), `.photo` (`img`) |
+| Sections | `.section` with `h2`; `.section-summary`, `.section-highlights`, `.section-skills`, `.section-experience`, `.section-projects`, `.section-education`, `.section-certifications`, `.section-languages`, `.section-publications` |
+| Experience groups | `.group`, optional `h3` subtitle |
+| Entries | `.entry` (`article`), `.entry-compact` when no description, `h4` heading, `.entry-title`, `.context` |
+| Heading tags | `.tag`, `.tag-period`, `.tag-organization`, `.tag-place`, `.tag-place-distant`, `.tag-work-mode` |
+| Bullets | `.bullets` with `.highlights` or `.description`, `li`, `.bullet` |
+| Skills | `.skills` (`ul`), `.skill-group` (`strong`), `.keyword`, `.keyword-highlighted` |
+| Entry keywords | `.keywords` (`p`), `.keywords-label`, `.keyword`, `.keyword-highlighted` |
+| Other lines | `.lines` (`ul`) for education, certifications, languages and publications |
+| Separators | `.field-separator` between entry fields and keywords |
 
 Use ordinary element selectors for summary paragraphs, links, emphasis and list items. There are no predefined CSS variables.
 

@@ -45,6 +45,9 @@
   "markdown": {
     "parser": {
       "frontmatter": true
+    },
+    "formatter": {
+      "enabled": false
     }
   },
   "files": {
