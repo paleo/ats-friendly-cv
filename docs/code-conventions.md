@@ -40,7 +40,7 @@ A constraint TypeOnly cannot express goes to `validate.ts`, which reports it wit
 
 Follow the `top-down-typescript` skill: callers before helpers, functions over classes.
 
-Biome formats and lints: two-space indent, 100-column lines. Run `npm run lint`, and `npm run lint:fix` to apply fixes.
+Biome formats and lints: two-space indent, 100-column lines. markdownlint-cli2 checks Markdown. Run `npm run lint`, and `npm run lint:fix` to apply fixes.
 
 ## Languages
 
