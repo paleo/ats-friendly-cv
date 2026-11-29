@@ -9,7 +9,7 @@ read_when:
 
 ## Setup and Workflow
 
-Use npm and Node.js 24 or later, as declared in `package.json`:
+Use npm and Node.js 26 or later, as declared in `.nvmrc` and `package.json`:
 
 ```sh
 npm install
@@ -25,7 +25,7 @@ Read [Architecture](architecture.md) for the generation pipeline and `AGENTS.md`
 
 ## TypeScript Without a Build
 
-Node 24 runs `src/*.ts` directly by stripping the types. The TypeScript compiler only checks (`noEmit`), so:
+Node runs `src/*.ts` directly by stripping the types. The TypeScript compiler only checks (`noEmit`), so:
 
 - Use only erasable syntax (`erasableSyntaxOnly`): no enums, no namespaces, no parameter properties.
 - Import local files with their `.ts` extension. Biome enforces it (`useImportExtensions`).
@@ -40,7 +40,7 @@ A constraint TypeOnly cannot express goes to `validate.ts`, which reports it wit
 
 Follow the `top-down-typescript` skill: callers before helpers, functions over classes.
 
-Biome formats and lints: two-space indent, 100-column lines. Run `npm run lint`, and `npm run lint:fix` to apply fixes.
+Biome formats and lints: two-space indent, 100-column lines. markdownlint-cli2 checks Markdown. Run `npm run lint`, and `npm run lint:fix` to apply fixes.
 
 ## Languages
 

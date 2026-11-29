@@ -47,7 +47,7 @@ Keep text selectable, in DOM reading order, with standard section titles. Avoid 
 
 The renderer already inserts a real `•` in `.bullet`. Disable native markers on `.bullets` to avoid duplicate bullets and give `.bullet` enough space before the text. Reset markers and indentation on `.personal-details`, `.skills` and `.lines` as appropriate.
 
-Keep each `.personal-details li` as its own line. The target joins details within a line with ` – `; preserve these separators and keep email addresses, phone numbers and URLs intact. Add spacing after `.skill-group` and `.keywords-label`, which sit directly before their values.
+Keep each `.personal-details li` as its own line. The target joins details within a line with the `detailSeparator` label, an en dash between spaces; preserve these separators and keep email addresses, phone numbers and URLs intact. Add spacing after `.skill-group` and `.keywords-label`, which sit directly before their values.
 
 The optional `.photo` has an empty `alt` and is inlined by the renderer. Set its dimensions and position explicitly, reserve room in `.cv-header`, and check that it neither covers contact text nor changes the reading order. Include it only with the owner's agreement.
 

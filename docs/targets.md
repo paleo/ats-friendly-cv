@@ -34,7 +34,7 @@ Optional `taxonomy` groups the experience; see [CV Data](cv-data.md#taxonomies).
 
 ## Personal Details
 
-`personalDetails` is an array of lines. Each line lists details, joined by ` – `. A detail is one of:
+`personalDetails` is an array of lines. Each line lists details, joined by the `detailSeparator` label, an en dash between spaces. A detail is one of:
 
 - a built-in detail: `location` (the locality and the country of the address), `postalAddress`, `phone`, `email`, `birthDate`, `age`;
 - a key of the CV's `contact.links`, shown as its URL without scheme;
