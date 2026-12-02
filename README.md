@@ -8,16 +8,25 @@ Build your own CV generator with a coding agent in a private clone of this repos
 - **Your design.** The agent creates the PDF stylesheet around your preferences. No PDF design or fonts are bundled.
 - **LinkedIn helper.** A page with one copyable field per LinkedIn input.
 
+## Installation
+
+```sh
+mkdir .plans
+npx -y alignfirst workspace setup
+npm install
+npx playwright install chromium
+```
+
 ## Getting Started
 
-Give your agent (Claude Code, Codex, etc.) your existing CV and ask:
+Create a private copy of this repository before adding personal CV data. Clone that copy: cloning the public source sets the public repository as `origin`. Before pushing personal data, verify that the destination is private and belongs to you.
+
+Give your coding agent your existing CV and ask:
 
 ```markdown
 My old CV: `/path/to/my/cv.docx`
 
-Clone the repository: `git clone https://github.com/paleo/ats-friendly-cv.git my-cv && cd my-cv && npm i`
-
-Set up this project and create a first draft of my new CV. Keep the original texts by default. Ask me about the design, build my stylesheet, then generate and check the PDF.
+Create a first draft of my new CV. Keep the original texts by default. Ask me about the design, build my stylesheet, then generate and check the PDF.
 ```
 
 ## Generate a CV

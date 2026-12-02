@@ -4,25 +4,14 @@ A starting point for a custom CV generator in a private clone. Generates ATS-fri
 
 ## Start every session with the project context
 
-Run `npx -y alignfirst context` from the repository root as your first command, whatever the task. It prints the project conventions (ticket IDs, branch names, commits), the documentation map, and the AlignFirst protocols.
+Run `npx -y alignfirst context` from the repository root once, as your first command in the session, whatever the task. It prints the project conventions, the documentation map, and the AlignFirst protocols.
 
 ## Two Kinds of Tasks
 
 - **Editing a CV.** `cv/` is the default location for user-created `cv.json`, stylesheets and `targets/`; it may not exist yet. Follow `docs/agent-guide.md`. `examples/` holds fictional CVs; edit them only to improve the project.
 - **Changing the project.** Code in `src/`, types in `types/`, labels in `labels/`. Read `docs/code-conventions.md`. Test PDFs with temporary copies of fictional examples and throwaway CSS; leave `examples/` and `cv/` untouched for tests.
 
-## Essential Documentation
-
-- `docs/agent-guide.md` — procedures to create, target, translate or review a CV.
-- `docs/pdf-style.md` — gather design preferences, author CSS and check the PDF.
-- `docs/architecture.md`
-- `docs/code-conventions.md`
-
-## Workspaces
-
-Run `npx -y alignfirst workspace --guide` for the lifecycle procedures. Setup is protocol-ready only: it shares effective `.plans` and usable untracked `.local`, without installing dependencies or starting services. Follow `docs/code-conventions.md` for application setup and checks.
-
-Exclude `.plans`, `.local` and `.local-wt` from broad codebase searches. External worktree owners run workspace teardown before deleting their checkout.
+Use the current worktree's own npm dependencies for project checks.
 
 ## Writing
 
@@ -37,6 +26,6 @@ Keep every text clear, concise and short, whether CV content or documentation. F
 
 ## Generated PDF
 
-- No PDF design or fonts are bundled. Ask the owner about their preferences, write `cv/style.css`, and set `"stylesheets": ["../style.css"]` in each target. PDF generation requires a nonempty list; LinkedIn and skill-years do not.
+- Follow [PDF Style](docs/pdf-style.md) when gathering design preferences, writing CSS or checking the layout.
 - The PDF must be ATS-friendly: real, selectable text in reading order, standard section titles. See `docs/ats.md`.
 - The appearance: a white background, no gradients. Color only marks tags.

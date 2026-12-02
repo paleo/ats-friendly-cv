@@ -14,6 +14,5 @@
   "plans": {
     "repositoryFolder": "ats-friendly-cv",
     "autoArchive": true
-  },
-  "developerInstructions": "docs/code-conventions.md"
+  }
 }
